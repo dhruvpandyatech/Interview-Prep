@@ -1,6 +1,7 @@
 import React from 'react'
 
 const SignIn = () => {
+  const
   return (
     <div className='flex justify-center items-center min-h-screen bg-gray-100'>
     <div className='w-80 p-6 border border-gray-300 h-80 rounded-lg shadow-md bg-white '>
@@ -20,3 +21,4 @@ const SignIn = () => {
 }
 
 export default SignIn
+
